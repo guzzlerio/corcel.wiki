@@ -1,5 +1,3 @@
-# The Corcel development process
-
 ## Starting a ticket
 
 1. Create a new branch from `develop` with the name of the branch following the convention `#<issue-number><lower-case-snaked-name>`.
